@@ -15,7 +15,7 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
     "start": "vite",
-    "build": "vite build",
+    "build": "vite build && node scripts/pages-fallback.mjs",
     "preview": "vite preview"
   },
   "browserslist": {
